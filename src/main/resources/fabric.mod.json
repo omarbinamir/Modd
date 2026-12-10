@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "unseendonations",
+  "version": "${version}",
+  "name": "Unseen Donations",
+  "description": "Server-side donation animations for Unseensmp.com: basic, crazy, nuke and nuke raid. Shows the donor's name to everyone.",
+  "authors": ["Unseensmp"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.unseensmp.donations.UnseenDonations"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
